@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Order Burger</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <div class="logo">Order Burger</div>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="recipe.html">Recipes</a></li>
+        <li><a href="order.html">Order</a></li>
+        <li><a href="login.html">Login</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+
+    <h1>Place Your Order</h1>
+
+    <form class="order-form">
+        <label>Your Name</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <label>Burger Type</label>
+        <select required>
+            <option>Zinger Burger</option>
+            <option>Chicken Burger</option>
+            <option>Beef Burger</option>
+            <option>Cheese Burger</option>
+            <option>Veggie Burger</option>
+        </select>
+
+        <label>Quantity</label>
+        <input type="number" min="1" value="1">
+
+        <label>Delivery Address</label>
+        <textarea placeholder="Enter your address"></textarea>
+
+        <button type="submit" class="order-btn">Confirm Order</button>
+    </form>
+
+    <p class="footer">© 2026 Zinger Burger Website</p>
+</div>
+
+</body>
+</html>

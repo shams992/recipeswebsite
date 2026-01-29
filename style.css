@@ -1,0 +1,206 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff3e0;
+}
+
+
+nav {
+    background-color: #d84315;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+nav .logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+
+.container {
+    width: 70%;
+    margin: 30px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h1 {
+    text-align: center;
+    color: #bf360c;
+}
+
+h2 {
+    color: #d84315;
+}
+
+.burger-img {
+    display: block;
+    width: 60%;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+
+.order-section {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.order-btn {
+    background-color: #d84315;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 18px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.order-btn:hover {
+    background-color: #bf360c;
+}
+
+ul, ol {
+    line-height: 1.6;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 30px;
+    color: gray;
+}
+
+/* LOGIN */
+
+.login-container {
+    background: #fff;
+    padding: 30px;
+    width: 320px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    
+}
+.main-logo{
+     height: 100vh;
+    background: linear-gradient(135deg, #ff9800, #ff5722);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-container h2 {
+    color: #ff5722;
+    margin-bottom: 5px;
+}
+
+.login-container p {
+    font-size: 14px;
+    margin-bottom: 20px;
+    color: #555;
+    
+}
+
+.input-group {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+.input-group input:focus {
+    border-color: #ff5722;
+}
+
+.submit {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background: #ff5722;
+    color: #fff;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #e64a19;
+}
+
+.signup {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.signup a {
+    color: #ff5722;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.recipe-box {
+    background: #fff;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 6px;
+}
+
+.order-form {
+    max-width: 400px;
+    margin: auto;
+}
+
+.order-form label {
+    display: block;
+    margin-top: 10px;
+}
+
+.order-form input,
+.order-form select,
+.order-form textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+.order-form textarea {
+    height: 80px;
+}
